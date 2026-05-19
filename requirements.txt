@@ -1,0 +1,7 @@
+pyside6
+faster-whisper
+ffmpeg-python
+yt-dlp
+sounddevice
+soundfile
+numpy

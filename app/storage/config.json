@@ -1,0 +1,8 @@
+{
+    "default_model": "small",
+    "default_language": "auto",
+    "output_folder": "C:\\Users\\USER\\Documents\\FreeSpeech",
+    "theme": "system",
+    "auto_save_history": true,
+    "keep_temp_files": false
+}

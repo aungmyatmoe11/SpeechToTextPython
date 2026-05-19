@@ -1,0 +1,174 @@
+2026-05-14 12:10:38,895 [INFO] app.core.recorder: Started recording microphone.
+2026-05-14 12:10:44,355 [INFO] app.core.recorder: Stopped recording microphone. Saving to C:\Users\USER\temp_mic_record.wav
+2026-05-14 12:10:50,108 [INFO] app.core.transcriber: Loading faster-whisper model: tiny
+2026-05-14 12:10:50,109 [INFO] app.core.transcriber: Using device: cpu, compute_type: int8
+2026-05-14 12:10:52,543 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-tiny/revision/main "HTTP/1.1 200 OK"
+2026-05-14 12:10:52,905 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-tiny/resolve/d90ca5fe260221311c53c58e660288d3deb8d356/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-14 12:10:52,906 [WARNING] huggingface_hub.utils._http: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-05-14 12:10:52,942 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny/d90ca5fe260221311c53c58e660288d3deb8d356/config.json "HTTP/1.1 200 OK"
+2026-05-14 12:10:52,983 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny/d90ca5fe260221311c53c58e660288d3deb8d356/config.json "HTTP/1.1 200 OK"
+2026-05-14 12:10:53,617 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-tiny/resolve/d90ca5fe260221311c53c58e660288d3deb8d356/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-14 12:10:53,618 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-tiny/resolve/d90ca5fe260221311c53c58e660288d3deb8d356/model.bin "HTTP/1.1 302 Found"
+2026-05-14 12:10:53,618 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-tiny/resolve/d90ca5fe260221311c53c58e660288d3deb8d356/vocabulary.txt "HTTP/1.1 307 Temporary Redirect"
+2026-05-14 12:10:53,662 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny/d90ca5fe260221311c53c58e660288d3deb8d356/vocabulary.txt "HTTP/1.1 200 OK"
+2026-05-14 12:10:53,662 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny/d90ca5fe260221311c53c58e660288d3deb8d356/tokenizer.json "HTTP/1.1 200 OK"
+2026-05-14 12:10:53,706 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny/d90ca5fe260221311c53c58e660288d3deb8d356/tokenizer.json "HTTP/1.1 200 OK"
+2026-05-14 12:10:53,707 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny/d90ca5fe260221311c53c58e660288d3deb8d356/vocabulary.txt "HTTP/1.1 200 OK"
+2026-05-14 12:10:53,970 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-tiny/xet-read-token/d90ca5fe260221311c53c58e660288d3deb8d356 "HTTP/1.1 200 OK"
+2026-05-14 12:11:07,223 [INFO] app.core.transcriber: Starting transcription for C:\Users\USER\temp_mic_record.wav
+2026-05-14 12:11:07,282 [INFO] faster_whisper: Processing audio with duration 00:05.408
+2026-05-14 12:11:07,532 [INFO] faster_whisper: Detected language 'en' with probability 0.70
+2026-05-14 12:11:07,537 [INFO] app.core.transcriber: Detected language 'en' with probability 0.7042337656021118
+2026-05-14 12:11:17,179 [INFO] app.core.recorder: Started recording microphone.
+2026-05-14 12:11:24,537 [INFO] app.core.recorder: Stopped recording microphone. Saving to C:\Users\USER\temp_mic_record.wav
+2026-05-14 12:11:26,555 [INFO] app.core.transcriber: Loading faster-whisper model: tiny
+2026-05-14 12:11:26,555 [INFO] app.core.transcriber: Using device: cpu, compute_type: int8
+2026-05-14 12:11:26,897 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-tiny/revision/main "HTTP/1.1 200 OK"
+2026-05-14 12:11:27,059 [INFO] app.core.transcriber: Starting transcription for C:\Users\USER\temp_mic_record.wav
+2026-05-14 12:11:27,094 [INFO] faster_whisper: Processing audio with duration 00:07.306
+2026-05-14 12:11:27,284 [INFO] faster_whisper: Detected language 'th' with probability 0.34
+2026-05-14 12:11:27,285 [INFO] app.core.transcriber: Detected language 'th' with probability 0.3426910638809204
+2026-05-14 12:11:37,382 [INFO] app.core.recorder: Started recording microphone.
+2026-05-14 12:11:43,131 [INFO] app.core.recorder: Stopped recording microphone. Saving to C:\Users\USER\temp_mic_record.wav
+2026-05-14 12:11:43,917 [INFO] app.core.transcriber: Loading faster-whisper model: tiny
+2026-05-14 12:11:43,918 [INFO] app.core.transcriber: Using device: cpu, compute_type: int8
+2026-05-14 12:11:44,548 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-tiny/revision/main "HTTP/1.1 200 OK"
+2026-05-14 12:11:44,704 [INFO] app.core.transcriber: Starting transcription for C:\Users\USER\temp_mic_record.wav
+2026-05-14 12:11:44,736 [INFO] faster_whisper: Processing audio with duration 00:05.694
+2026-05-14 12:11:44,740 [INFO] app.core.transcriber: Detected language 'my' with probability 1
+2026-05-14 12:13:21,045 [INFO] app.core.recorder: Started recording microphone.
+2026-05-14 12:13:30,894 [INFO] app.core.recorder: Stopped recording microphone. Saving to C:\Users\USER\temp_mic_record.wav
+2026-05-14 12:21:29,475 [INFO] app.core.recorder: Started recording microphone.
+2026-05-14 12:21:34,834 [INFO] app.core.recorder: Stopped recording microphone. Saving to C:\Users\USER\temp_mic_record.wav
+2026-05-14 12:21:36,181 [INFO] app.core.transcriber: Loading faster-whisper model: tiny
+2026-05-14 12:21:36,182 [INFO] app.core.transcriber: Using device: cpu, compute_type: int8
+2026-05-14 12:21:36,995 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-tiny/revision/main "HTTP/1.1 200 OK"
+2026-05-14 12:21:37,183 [INFO] app.core.transcriber: Starting transcription for C:\Users\USER\temp_mic_record.wav
+2026-05-14 12:21:37,222 [INFO] faster_whisper: Processing audio with duration 00:05.304
+2026-05-14 12:21:37,457 [INFO] faster_whisper: Detected language 'tl' with probability 0.52
+2026-05-14 12:21:37,458 [INFO] app.core.transcriber: Detected language 'tl' with probability 0.5160264372825623
+2026-05-14 12:21:41,359 [INFO] app.core.transcriber: Loading faster-whisper model: large-v3
+2026-05-14 12:21:41,360 [INFO] app.core.transcriber: Using device: cpu, compute_type: int8
+2026-05-14 12:21:41,636 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-large-v3/revision/main "HTTP/1.1 200 OK"
+2026-05-14 12:21:41,910 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-large-v3/resolve/edaa852ec7e145841d8ffdb056a99866b5f0a478/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-14 12:21:41,946 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-large-v3/edaa852ec7e145841d8ffdb056a99866b5f0a478/config.json "HTTP/1.1 200 OK"
+2026-05-14 12:21:41,985 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-large-v3/edaa852ec7e145841d8ffdb056a99866b5f0a478/config.json "HTTP/1.1 200 OK"
+2026-05-14 12:21:41,986 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-large-v3/resolve/edaa852ec7e145841d8ffdb056a99866b5f0a478/vocabulary.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-14 12:21:41,986 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-large-v3/resolve/edaa852ec7e145841d8ffdb056a99866b5f0a478/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-14 12:21:41,986 [WARNING] huggingface_hub.utils._http: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-05-14 12:21:41,993 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-large-v3/resolve/edaa852ec7e145841d8ffdb056a99866b5f0a478/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-14 12:21:41,993 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-large-v3/resolve/edaa852ec7e145841d8ffdb056a99866b5f0a478/model.bin "HTTP/1.1 302 Found"
+2026-05-14 12:21:42,024 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-large-v3/edaa852ec7e145841d8ffdb056a99866b5f0a478/tokenizer.json "HTTP/1.1 200 OK"
+2026-05-14 12:21:42,024 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-large-v3/edaa852ec7e145841d8ffdb056a99866b5f0a478/vocabulary.json "HTTP/1.1 200 OK"
+2026-05-14 12:21:42,028 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-large-v3/edaa852ec7e145841d8ffdb056a99866b5f0a478/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-05-14 12:21:42,067 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-large-v3/edaa852ec7e145841d8ffdb056a99866b5f0a478/vocabulary.json "HTTP/1.1 200 OK"
+2026-05-14 12:21:42,071 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-large-v3/edaa852ec7e145841d8ffdb056a99866b5f0a478/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-05-14 12:21:42,073 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-large-v3/edaa852ec7e145841d8ffdb056a99866b5f0a478/tokenizer.json "HTTP/1.1 200 OK"
+2026-05-14 12:21:42,273 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-large-v3/xet-read-token/edaa852ec7e145841d8ffdb056a99866b5f0a478 "HTTP/1.1 200 OK"
+2026-05-14 12:42:59,932 [INFO] app.core.recorder: Started recording microphone.
+2026-05-14 12:43:11,192 [INFO] app.core.recorder: Stopped recording microphone. Saving to C:\Users\USER\Documents\FreeSpeech\temp_mic_record.wav
+2026-05-14 12:43:21,420 [INFO] app.core.transcriber: Loading faster-whisper model: small
+2026-05-14 12:43:21,420 [INFO] app.core.transcriber: Using device: cuda, compute_type: float16
+2026-05-14 12:43:23,186 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+2026-05-14 12:43:23,459 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-14 12:43:23,501 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-small/536b0662742c02347bc0e980a01041f333bce120/config.json "HTTP/1.1 200 OK"
+2026-05-14 12:43:23,534 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/vocabulary.txt "HTTP/1.1 307 Temporary Redirect"
+2026-05-14 12:43:23,535 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-14 12:43:23,535 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/model.bin "HTTP/1.1 302 Found"
+2026-05-14 12:43:23,535 [WARNING] huggingface_hub.utils._http: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-05-14 12:43:23,561 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-small/536b0662742c02347bc0e980a01041f333bce120/config.json "HTTP/1.1 200 OK"
+2026-05-14 12:43:23,576 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-small/536b0662742c02347bc0e980a01041f333bce120/vocabulary.txt "HTTP/1.1 200 OK"
+2026-05-14 12:43:23,578 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-small/536b0662742c02347bc0e980a01041f333bce120/tokenizer.json "HTTP/1.1 200 OK"
+2026-05-14 12:43:23,619 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-small/536b0662742c02347bc0e980a01041f333bce120/vocabulary.txt "HTTP/1.1 200 OK"
+2026-05-14 12:43:23,621 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-small/536b0662742c02347bc0e980a01041f333bce120/tokenizer.json "HTTP/1.1 200 OK"
+2026-05-14 12:43:24,240 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/xet-read-token/536b0662742c02347bc0e980a01041f333bce120 "HTTP/1.1 200 OK"
+2026-05-14 12:44:50,254 [INFO] app.core.transcriber: Starting transcription for C:\Users\USER\Documents\FreeSpeech\temp_mic_record.wav
+2026-05-14 12:44:50,334 [INFO] faster_whisper: Processing audio with duration 00:11.206
+2026-05-14 12:44:50,536 [ERROR] app.workers.transcription_worker: Transcription failed: Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\Web\Work\SpeechToTextPython\app\workers\transcription_worker.py", line 36, in run
+    result = self.transcriber.transcribe(
+        audio_path=self.audio_path,
+    ...<5 lines>...
+        compute_type_preference=self.compute_type_preference,
+    )
+  File "C:\Users\USER\Desktop\Web\Work\SpeechToTextPython\app\core\transcriber.py", line 89, in transcribe
+    segments, info = self.model.transcribe(audio_path, language=lang_param, initial_prompt=initial_prompt, beam_size=5)
+                     ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\site-packages\faster_whisper\transcribe.py", line 942, in transcribe
+    ) = self.detect_language(
+        ~~~~~~~~~~~~~~~~~~~~^
+        features=features[..., seek:],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        language_detection_segments=language_detection_segments,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        language_detection_threshold=language_detection_threshold,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\site-packages\faster_whisper\transcribe.py", line 1819, in detect_language
+    encoder_output = self.encode(
+        pad_or_trim(features[..., i : i + self.feature_extractor.nb_max_frames])
+    )
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\site-packages\faster_whisper\transcribe.py", line 1400, in encode
+    return self.model.encode(features, to_cpu=to_cpu)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Library cublas64_12.dll is not found or cannot be loaded
+
+2026-05-14 14:42:05,534 [INFO] app.core.recorder: Started recording microphone.
+2026-05-14 14:42:11,773 [INFO] app.core.recorder: Stopped recording microphone. Saving to C:\Users\USER\Documents\FreeSpeech\temp_mic_record.wav
+2026-05-14 14:42:13,167 [INFO] app.core.transcriber: Loading faster-whisper model: small
+2026-05-14 14:42:13,167 [INFO] app.core.transcriber: Using device: cuda, compute_type: float16
+2026-05-14 14:42:21,183 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+2026-05-14 14:42:22,514 [INFO] app.core.transcriber: Starting transcription for C:\Users\USER\Documents\FreeSpeech\temp_mic_record.wav
+2026-05-14 14:42:22,563 [INFO] faster_whisper: Processing audio with duration 00:06.188
+2026-05-14 14:42:22,591 [ERROR] app.workers.transcription_worker: Transcription failed: Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\Web\Work\SpeechToTextPython\app\workers\transcription_worker.py", line 36, in run
+    result = self.transcriber.transcribe(
+        audio_path=self.audio_path,
+    ...<5 lines>...
+        compute_type_preference=self.compute_type_preference,
+    )
+  File "C:\Users\USER\Desktop\Web\Work\SpeechToTextPython\app\core\transcriber.py", line 111, in transcribe
+    segments, info = self.model.transcribe(audio_path, language=lang_param, initial_prompt=initial_prompt, beam_size=5)
+                     ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\site-packages\faster_whisper\transcribe.py", line 942, in transcribe
+    ) = self.detect_language(
+        ~~~~~~~~~~~~~~~~~~~~^
+        features=features[..., seek:],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        language_detection_segments=language_detection_segments,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        language_detection_threshold=language_detection_threshold,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\site-packages\faster_whisper\transcribe.py", line 1819, in detect_language
+    encoder_output = self.encode(
+        pad_or_trim(features[..., i : i + self.feature_extractor.nb_max_frames])
+    )
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python313\Lib\site-packages\faster_whisper\transcribe.py", line 1400, in encode
+    return self.model.encode(features, to_cpu=to_cpu)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Library cublas64_12.dll is not found or cannot be loaded
+
+2026-05-14 14:44:19,078 [INFO] app.core.recorder: Started recording microphone.
+2026-05-14 14:44:23,837 [INFO] app.core.recorder: Stopped recording microphone. Saving to C:\Users\USER\Documents\FreeSpeech\temp_mic_record.wav
+2026-05-14 14:44:24,513 [INFO] app.core.transcriber: Loading faster-whisper model: small
+2026-05-14 14:44:24,514 [INFO] app.core.transcriber: Using device: cuda, compute_type: float16
+2026-05-14 14:44:25,445 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+2026-05-14 14:44:25,994 [INFO] app.core.transcriber: Starting transcription for C:\Users\USER\Documents\FreeSpeech\temp_mic_record.wav
+2026-05-14 14:44:26,030 [INFO] faster_whisper: Processing audio with duration 00:04.706
+2026-05-14 14:44:26,037 [WARNING] app.core.transcriber: CUDA runtime failed during transcription (Library cublas64_12.dll is not found or cannot be loaded). Falling back to CPU.
+2026-05-14 14:44:26,037 [WARNING] app.core.transcriber: Switching to CPU int8 and retrying transcription.
+2026-05-14 14:44:26,525 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+2026-05-14 14:44:27,330 [INFO] faster_whisper: Processing audio with duration 00:04.706
+2026-05-14 14:44:28,547 [INFO] faster_whisper: Detected language 'en' with probability 0.57
+2026-05-14 14:44:28,572 [INFO] app.core.transcriber: Detected language 'en' with probability 0.5679604411125183
+2026-05-14 14:44:41,203 [INFO] app.core.recorder: Started recording microphone.
+2026-05-14 14:44:46,562 [INFO] app.core.recorder: Stopped recording microphone. Saving to C:\Users\USER\Documents\FreeSpeech\temp_mic_record.wav
+2026-05-14 14:44:47,398 [INFO] app.core.transcriber: Loading faster-whisper model: small
+2026-05-14 14:44:47,399 [INFO] app.core.transcriber: Using device: cuda, compute_type: float16
+2026-05-14 14:44:47,741 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+2026-05-14 14:44:48,470 [INFO] app.core.transcriber: Starting transcription for C:\Users\USER\Documents\FreeSpeech\temp_mic_record.wav
+2026-05-14 14:44:48,508 [INFO] faster_whisper: Processing audio with duration 00:05.304
+2026-05-14 14:44:48,512 [INFO] app.core.transcriber: Detected language 'my' with probability 1
